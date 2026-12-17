@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-16T10:33:03+00:00",
-  "dataset_id": "10.5281_zenodo.221095.claim-dfv2-5",
+  "generated_at": "2026-12-17T14:59:20+00:00",
+  "dataset_id": "nm001798",
   "dataset_title": "Validity Of Two Automatic Artifact Reduction Software Methods In Ictal Eeg Interpretation. Dataset 1",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -211,7 +211,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261216T103258Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T145915Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -229,30 +229,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "d3ca5fa2cb8c76c9",
+      "cache_root": "f5a3a1addda4117a",
       "complete": true
     },
-    "generated_at": "2026-12-16T10:32:58+00:00",
-    "invocation_id": "8786965373644c94a31cc1b5b6246913",
+    "generated_at": "2026-12-17T14:59:15+00:00",
+    "invocation_id": "c0dfdcb7c0c946c4b08c1b431378ed08",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00027191638946533203,
-        "overview": 0.000648796558380127,
-        "data_volume": 0.0017495602369308472,
-        "study_overview": 0.3675619214773178,
-        "sensor3d": 0.0001370161771774292,
-        "events": 0.005552828311920166,
-        "evoked": 2.7865171432495117e-06,
-        "decoding": 1.7136335372924805e-06,
-        "drop_grid": 1.6242265701293945e-06,
-        "encoding": 2.115964889526367e-06,
-        "connectivity": 1.3113021850585938e-06,
-        "config": 0.005462929606437683,
-        "runtime": 0.00014850497245788574
+        "verdict": 0.00024816393852233887,
+        "overview": 0.0005812346935272217,
+        "data_volume": 0.001716509461402893,
+        "study_overview": 0.26353801786899567,
+        "sensor3d": 0.00013372302055358887,
+        "events": 0.005214601755142212,
+        "evoked": 3.248453140258789e-06,
+        "decoding": 1.9222497940063477e-06,
+        "drop_grid": 1.7583370208740234e-06,
+        "encoding": 1.6093254089355469e-06,
+        "connectivity": 1.8328428268432617e-06,
+        "config": 0.005095958709716797,
+        "runtime": 0.00011883676052093506
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -260,7 +260,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-16T10:32:58+00:00",
+      "recorded_at": "2026-12-17T14:59:15+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -268,19 +268,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 0.8587484806776047,
-      "accounted_s": 0.7003847807645798,
-      "overhead_s": 0.1583636999130249,
+      "total_s": 0.6499442607164383,
+      "accounted_s": 0.5293788313865662,
+      "overhead_s": 0.12056542932987213,
       "phases": {
-        "events loading (Study.run)": 0.2533717006444931,
-        "events url map": 0.009909987449645996,
-        "figures build": 0.0019021928310394287,
-        "verdict": 0.0002034604549407959,
-        "report + figures": 0.43499743938446045
+        "events loading (Study.run)": 0.17917124927043915,
+        "events url map": 0.0071343183517456055,
+        "figures build": 0.0017611980438232422,
+        "verdict": 0.0002025812864303589,
+        "report + figures": 0.3411094844341278
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261216T103258Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T145915Z_validation.single.html"
   },
   "failures": []
 }
