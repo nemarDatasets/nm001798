@@ -1,0 +1,20 @@
+{
+  "Name": "Validity Of Two Automatic Artifact Reduction Software Methods In Ictal Eeg Interpretation. Dataset 1",
+  "BIDSVersion": "1.9.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Weiss, Shennan"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.221095",
+      "DOI": "10.5281/zenodo.221095",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
