@@ -1,3 +1,6 @@
+1.0.1 2026-12-19
+  - Documented 15-recording seizure EEG subset in README.
+
 1.0.0 2026-12-19
   - Address NEMAR reviewer feedback in README.
   - Initial BIDS conversion from https://doi.org/10.5281/zenodo.221095.

@@ -8,3 +8,7 @@ Converted to BIDS (15 recordings, 7.7708 h).
 
 ## Source Mapping
 The cited Zenodo release (10.5281/zenodo.221095) contains 24 EDF files (including 14 `_out` AR2-processed files). This BIDS copy converts the 15 retained recordings across 15 subject labels.
+
+## Converted Seizure EEG Subset
+
+This conversion includes 15 seizure EEG recordings from the cited 24-file release.
