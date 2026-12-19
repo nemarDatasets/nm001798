@@ -1,3 +1,6 @@
+1.0.3 2026-12-19
+  - Distinguished 15 recording labels from 8 patients and 10 unprocessed vs 5 AR2-filtered recordings in README.
+
 1.0.2 2026-12-19
   - Documented Zenodo 221095 unprocessed vs AR2 (_out) file mapping in README.
 

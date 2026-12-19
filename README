@@ -16,3 +16,7 @@ This conversion includes 15 seizure EEG recordings from the cited 24-file releas
 ## Zenodo 221095 File Mapping
 
 The upstream Zenodo record (`10.5281/zenodo.221095`) contains 24 files (10 unprocessed, 14 AR2 artifact-reduced `*_out` files). This BIDS conversion includes 15 seizure EEG recordings from that release.
+
+## Layer & Patient Mapping
+
+The 15 BIDS subject/recording labels (sub-01, sub-02, sub-03, sub-04, sub-05, sub-06, sub-07, sub-08, sub-09, sub-10, sub-11, sub-12, sub-13, sub-14, sub-15) represent 15 individual recordings from the 8 patients in the source study (not 15 independent people): 10 correspond to the unprocessed EDF layer and 5 correspond to the AR2 artifact-reduced (`_out`) layer.
