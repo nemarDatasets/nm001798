@@ -12,3 +12,7 @@ The cited Zenodo release (10.5281/zenodo.221095) contains 24 EDF files (includin
 ## Converted Seizure EEG Subset
 
 This conversion includes 15 seizure EEG recordings from the cited 24-file release.
+
+## Zenodo 221095 File Mapping
+
+The upstream Zenodo record (`10.5281/zenodo.221095`) contains 24 files (10 unprocessed, 14 AR2 artifact-reduced `*_out` files). This BIDS conversion includes 15 seizure EEG recordings from that release.

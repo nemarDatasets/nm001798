@@ -1,3 +1,6 @@
+1.0.2 2026-12-19
+  - Documented Zenodo 221095 unprocessed vs AR2 (_out) file mapping in README.
+
 1.0.1 2026-12-19
   - Documented 15-recording seizure EEG subset in README.
 
