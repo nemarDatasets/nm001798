@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Validity Of Two Automatic Artifact Reduction Software Methods In Ictal Eeg Interpretation. Dataset 1",
-  "description": "This dataset contains 15 seizure EEG recordings (about 7.8 hours in total) converted to BIDS from a Zenodo release. The release was assembled to evaluate automatic artifact reduction software methods in ictal EEG interpretation. The source release includes unprocessed recordings and AR2 artifact-reduced files in EDF format.",
+  "description": "A BIDS conversion of an open-access ictal EEG dataset used to evaluate two automatic artifact reduction software methods in seizure EEG interpretation. It contains 15 seizure recordings (about 7.8 hours) from 8 patients, including both unprocessed recordings and recordings processed with AR2 artifact reduction.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -13,7 +13,10 @@
       "term": "EEG"
     },
     {
-      "term": "seizure"
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
     },
     {
       "term": "ictal EEG"
@@ -22,14 +25,9 @@
       "term": "artifact reduction"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Epilepsy",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Seizures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -67,5 +65,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "467d4a1342bcf6931b761b128afec749c5fd881949bb2f9f7caa153334d6b5d4"
+  "methods_description": "The source Zenodo release contains 24 EDF files: 10 unprocessed and 14 AR2 artifact-reduced (_out) files. This BIDS conversion retains 15 recordings, 10 from the unprocessed layer and 5 from the AR2-processed layer, assigned to 15 subject labels.",
+  "source_hash": "a256cb14bae863d329433029c2b98f98e69ba7a2f59f82673fb07a7dc05bc77a"
 }
