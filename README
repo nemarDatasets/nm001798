@@ -5,3 +5,6 @@ Converted to BIDS (15 recordings, 7.7708 h).
 - Source: https://doi.org/10.5281/zenodo.221095
 - License: CC-BY-4.0
 - Ethics: Ethics approval statement was not provided in the upstream record.
+
+## Source Mapping
+The cited Zenodo release (10.5281/zenodo.221095) contains 24 EDF files (including 14 `_out` AR2-processed files). This BIDS copy converts the 15 retained recordings across 15 subject labels.
