@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Validity Of Two Automatic Artifact Reduction Software Methods In Ictal Eeg Interpretation. Dataset 1",
-  "description": "This dataset contains 15 ictal (seizure) EEG recordings, totaling about 7.8 hours, converted to BIDS from a Zenodo release. The source data were released to evaluate two automatic artifact reduction software methods in the interpretation of ictal EEG. The release includes EDF recordings and AR2-processed versions of some files.",
+  "description": "This dataset contains 15 seizure EEG recordings (about 7.8 hours in total) converted to BIDS from a Zenodo release. The release was assembled to evaluate automatic artifact reduction software methods in ictal EEG interpretation. The source release includes unprocessed recordings and AR2 artifact-reduced files in EDF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -67,5 +67,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a333a9e702c1a2a1de6c9ae78617d96c2cc10ba5cab72e96be86243b8d1fb1a8"
+  "source_hash": "467d4a1342bcf6931b761b128afec749c5fd881949bb2f9f7caa153334d6b5d4"
 }
