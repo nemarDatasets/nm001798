@@ -1,12 +1,19 @@
-1.0.3 2026-12-19
+1.0.4	2026-12-20
+  - Scrubbed sub-*_scans.tsv acq_time dates to n/a for de-identification.
+  - EthicsApprovals now quotes the source paper's approval (UCLA IRB#15-001481) instead of "exempt"; README ethics line matches.
+  - README title matches dataset Name; counts (15 labels, 0 sessions, 200 Hz, 14 to 40 channels) stated with per-recording channel counts.
+  - Added per-recording table: BIDS label, upstream EDF, layer (raw or AR2 _out), duration, channels.
+  - Corrected the layer split: the earlier "10 unprocessed + 5 AR2" statement did not match the upstream files. Four recordings appear in both layers; sub-04 to sub-06 are not yet assigned to a layer.
+  - README lists the omitted upstream files (9 EDF) and the directory layout.
+1.0.3	2026-12-19
   - Distinguished 15 recording labels from 8 patients and 10 unprocessed vs 5 AR2-filtered recordings in README.
 
-1.0.2 2026-12-19
+1.0.2	2026-12-19
   - Documented Zenodo 221095 unprocessed vs AR2 (_out) file mapping in README.
 
-1.0.1 2026-12-19
+1.0.1	2026-12-19
   - Documented 15-recording seizure EEG subset in README.
 
-1.0.0 2026-12-19
+1.0.0	2026-12-19
   - Address NEMAR reviewer feedback in README.
   - Initial BIDS conversion from https://doi.org/10.5281/zenodo.221095.

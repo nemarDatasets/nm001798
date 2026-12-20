@@ -1,7 +1,7 @@
 {
   "Name": "Validity Of Two Automatic Artifact Reduction Software Methods In Ictal Eeg Interpretation. Dataset 1",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -15,6 +15,6 @@
     }
   ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "This study was approved under UCLA IRB#15-001481. The EEG and clinical records were deidentified and research informed consent was not required."
   ]
 }

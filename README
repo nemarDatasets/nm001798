@@ -1,22 +1,92 @@
 # Validity Of Two Automatic Artifact Reduction Software Methods In Ictal Eeg Interpretation. Dataset 1
 
-Converted to BIDS (15 recordings, 7.7708 h).
+BIDS conversion of 15 seizure EEG recordings (7.7708 h) from the Zenodo release 10.5281/zenodo.221095. The set mixes unprocessed EDF recordings with recordings processed by AR2 artifact reduction (`*_out.edf` upstream).
 
-- Source: https://doi.org/10.5281/zenodo.221095
+- Source: https://doi.org/10.5281/zenodo.221095 (record version 1)
 - License: CC-BY-4.0
-- Ethics: Ethics approval statement was not provided in the upstream record.
+- Ethics: "This study was approved under UCLA IRB#15-001481. The EEG and clinical records were deidentified and research informed consent was not required." (Weiss et al., F1000Research 2017, https://doi.org/10.12688/f1000research.10569.2)
 
-## Source Mapping
-The cited Zenodo release (10.5281/zenodo.221095) contains 24 EDF files (including 14 `_out` AR2-processed files). This BIDS copy converts the 15 retained recordings across 15 subject labels.
+## Counts
 
-## Converted Seizure EEG Subset
+- 15 subject labels (`sub-01` to `sub-15`), 0 sessions, 1 task (`task`), 15 BrainVision recordings (`.vhdr`, `.vmrk`, `.eeg`).
+- Sampling rate: 200.0 Hz for all 15 recordings.
+- Total duration: 27,974.925 s (7.7708 h), from `RecordingDuration` in the `_eeg.json` sidecars.
+- Channels per recording: 14, 16, 17, 18, 19, or 40 (range 14 to 40). Nine recordings have 19 channels, one has 40, and the rest have 14, 16 (two), 17, or 18.
+- Each subject label is one recording, not one person. The source study (Weiss et al., 2017) reports 8 adult patients with suspected focal-onset seizures; the 15 labels do not map one-to-one to those patients, and the metadata does not record which labels share a patient. See "Layers and duplicates" below.
+- `participants.tsv` gives an age only for `sub-02` (30); all other values are `n/a`.
 
-This conversion includes 15 seizure EEG recordings from the cited 24-file release.
+## Recording details
 
-## Zenodo 221095 File Mapping
+- Channel names in `channels.tsv` use the 10-20 labels in the form `EEG <label>-Ref`, for example `EEG Fp1-Ref`, `EEG CZ-Ref`. The sidecars give no reference (`EEGReference: n/a`). All channels are typed `EEG` at 200.0 Hz with units µV.
+- `sub-02` has 40 channels: 19 `EEG <label>-Ref` channels plus 21 channels named `POL ...` (`POL A13`, `POL EKG`, `POL EMG`, `POL ROC`, `POL LLC`, `POL DC01` to `POL DC04`, and others). `channels.tsv` types all 40 as `EEG`, and the `POL` names do not follow the 10-20 scheme.
+- `sub-02` has `events.tsv` (28 events) and `events.json`. No other recording has an events file.
+- Recording start (`acq_time` in `sub-*_scans.tsv`): `n/a` (scrubbed for de-identification).
 
-The upstream Zenodo record (`10.5281/zenodo.221095`) contains 24 files (10 unprocessed, 14 AR2 artifact-reduced `*_out` files). This BIDS conversion includes 15 seizure EEG recordings from that release.
+## Per-recording table
 
-## Layer & Patient Mapping
+Matching uses the upstream EDF header (record count times record duration), the signal count and signal order, read from the Zenodo files. Upstream file names are the Zenodo names.
 
-The 15 BIDS subject/recording labels (sub-01, sub-02, sub-03, sub-04, sub-05, sub-06, sub-07, sub-08, sub-09, sub-10, sub-11, sub-12, sub-13, sub-14, sub-15) represent 15 individual recordings from the 8 patients in the source study (not 15 independent people): 10 correspond to the unprocessed EDF layer and 5 correspond to the AR2 artifact-reduced (`_out`) layer.
+| BIDS label | Upstream EDF | Layer | Duration (s) | Channels |
+|---|---|---|---|---|
+| sub-01 | s2clp_s10547_out.edf | AR2 (`_out`) | 16799.995 | 19 |
+| sub-02 | s2clp_spects2.edf | raw | 614.995 | 40 |
+| sub-03 | s3clp_sz_0044_out.edf | AR2 (`_out`) | 719.995 | 19 |
+| sub-04 | s3clp_sz_0118.edf **or** s3clp_sz_0118_out.edf | undetermined | 719.995 | 19 |
+| sub-05 | s3clp_sz_0240.edf **or** s3clp_sz_0240_out.edf | undetermined (one of the 0240 pair) | 359.995 | 19 |
+| sub-06 | the other 0240 file | undetermined (one of the 0240 pair) | 359.995 | 19 |
+| sub-07 | s3clp_sz_1253.edf | raw | 479.995 | 14 |
+| sub-08 | s3clp_sz_1253_out.edf | AR2 (`_out`) | 479.995 | 19 |
+| sub-09 | s3clp_sz_1627.edf | raw | 359.995 | 18 |
+| sub-10 | s3clp_sz_1627_out.edf | AR2 (`_out`) | 359.995 | 19 |
+| sub-11 | s3clp_sz_sz_0436.edf | raw | 839.995 | 16 |
+| sub-12 | s3clp_sz_sz_0436_out.edf | AR2 (`_out`) | 839.995 | 19 |
+| sub-13 | s4clp_s4_s5.edf | raw | 2519.995 | 17 |
+| sub-14 | s4clp_s7_out.edf | AR2 (`_out`) | 1559.995 | 19 |
+| sub-15 | s4clp_s9.edf | raw | 959.995 | 16 |
+
+Verified: sub-01, 02, 03, 07, 08, 09, 10, 11, 12, 13, 14, 15 each match exactly one upstream file by duration and channel order. sub-04, 05, and 06 each match a raw/`_out` pair with identical duration and channel order. The `.eeg` contents of sub-05 and sub-06 differ, so they are not identical copies. The two files of each pair cannot be assigned to a layer from the metadata alone.
+
+## Layers and duplicates
+
+The upstream release has 24 EDF files: 10 unprocessed (`*.edf`) and 14 AR2 artifact-reduced (`*_out.edf`). A raw file and its `_out` file are the same recording in two forms, with the same duration.
+
+- Four recordings are included in both layers: `s3clp_sz_0240` (sub-05 and sub-06), `s3clp_sz_1253` (sub-07 and sub-08), `s3clp_sz_1627` (sub-09 and sub-10), and `s3clp_sz_sz_0436` (sub-11 and sub-12). For these, one BIDS label is the raw recording and another is its AR2 form, so one recording appears twice.
+- The layer of sub-04 (`s3clp_sz_0118`) is undetermined.
+- Six subjects are raw (sub-02, 07, 09, 11, 13, 15) and six are AR2 (sub-01, 03, 08, 10, 12, 14). Together with sub-04 to sub-06, the 15 labels are not split 10 raw and 5 AR2 as earlier versions of this README stated.
+
+## Omitted upstream files
+
+Of the 24 upstream EDF files, 9 are not in this dataset:
+
+- AR2 (`_out`) files not included: `s4_clp_s4_s5_out.edf`, `s4_clp_s9_out.edf`, `s4clp_s1_s2_s3_out.edf`, `s2clp_spects2_out.edf`, `S1clp_42SZ_out.edf`, `s31clp_sz_0347_out.edf`.
+- Raw files not included: `s4clp_s7.edf`, `s4clp_s1_s2_s3.edf`.
+- Undetermined pair: `s3clp_sz_0118.edf` or `s3clp_sz_0118_out.edf`, whichever is not the layer of sub-04.
+
+No selection rule was recorded in the upstream record. The table above shows what each included label matches. Files that match no label (for example `S1clp_42SZ_out.edf`, 21240 s, and `s31clp_sz_0347_out.edf`, 600 s) are omitted.
+
+## Directory layout
+
+```
+CHANGES
+LICENSE
+README
+dataset_description.json
+participants.json
+participants.tsv
+sub-01/ ... sub-15/
+    sub-XX_scans.tsv
+    eeg/
+        sub-XX_task-task_eeg.vhdr
+        sub-XX_task-task_eeg.vmrk
+        sub-XX_task-task_eeg.eeg
+        sub-XX_task-task_eeg.json
+        sub-XX_task-task_channels.tsv
+        (sub-02 only: sub-02_task-task_events.tsv, sub-02_task-task_events.json)
+derivatives/neuralreport/
+    README.md
+    dataset_description.json
+    summary.json
+    report.html
+```
+
+The `.eeg` and `.vhdr` files are git-annex pointers in the repository; their content is retrieved with git-annex.
