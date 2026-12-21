@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Validity Of Two Automatic Artifact Reduction Software Methods In Ictal Eeg Interpretation. Dataset 1",
-  "description": "This dataset contains 15 scalp EEG recordings of seizures (about 7.8 hours at 200 Hz) converted to BIDS from a Zenodo release. It was collected to evaluate automatic artifact reduction software for ictal EEG interpretation. The recordings mix unprocessed EDF files with files processed by the AR2 muscle artifact reduction method. They come from adult patients with suspected focal-onset seizures, and the same recording can appear in both raw and AR2-processed form.",
-  "methods_description": "Seizure EEG was recorded at 200 Hz with 14 to 40 channels using 10-20 electrode labels. Upstream EDF files were converted to BrainVision format. Some recordings were processed with the AR2 automatic artifact reduction method. The data were deidentified, and the study was approved under UCLA IRB#15-001481.",
+  "description": "This dataset contains 15 ictal scalp EEG recordings (about 7.8 hours at 200 Hz) from patients with suspected focal-onset seizures, converted to BIDS from a Zenodo release. It mixes unprocessed recordings with versions processed by the AR2 automatic muscle artifact reduction software, so some recordings appear in both raw and processed form. It supports evaluating automatic artifact reduction methods for ictal EEG interpretation.",
+  "methods_description": "Clinical EEG recordings were exported as EDF files and converted to BrainVision format in BIDS. Recordings have 14 to 40 channels, mostly 10-20 electrodes, sampled at 200 Hz. Raw and AR2-processed (_out) versions of the same recording are included for four pairs. The records were deidentified under UCLA IRB#15-001481.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,23 +16,23 @@
       "term": "EEG"
     },
     {
+      "term": "ictal EEG"
+    },
+    {
       "term": "Seizures",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
-    },
-    {
-      "term": "Artifacts",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016477"
-    },
-    {
-      "term": "ictal EEG"
     },
     {
       "term": "artifact reduction"
     },
     {
       "term": "muscle artifact"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4b11b80d1c3d3777d92a850b5aeb5f198bad9009447486172ace9217b9329bed"
+  "source_hash": "db00b824bb93bd8fc36c5895431532cee9c32e9c7643c2c60178e90a49ded253"
 }
