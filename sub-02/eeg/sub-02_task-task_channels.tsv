@@ -28,14 +28,14 @@ POL A26	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
 POL T2	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
 POL S1	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
 POL S2	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
-POL EMG	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
-POL ROC	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
-POL LLC	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
-POL EKG	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
-POL DC01	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
-POL DC02	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
-POL DC03	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
-POL DC04	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
+POL EMG	EMG	µV	0.0	100.0	ElectroMyoGram	200.0	good	n/a
+POL ROC	EOG	µV	0.0	100.0	ElectroOculoGram	200.0	good	n/a
+POL LLC	EOG	µV	0.0	100.0	ElectroOculoGram	200.0	good	n/a
+POL EKG	ECG	µV	0.0	100.0	ElectroCardioGram	200.0	good	n/a
+POL DC01	MISC	µV	0.0	100.0	DC auxiliary channel	200.0	good	n/a
+POL DC02	MISC	µV	0.0	100.0	DC auxiliary channel	200.0	good	n/a
+POL DC03	MISC	µV	0.0	100.0	DC auxiliary channel	200.0	good	n/a
+POL DC04	MISC	µV	0.0	100.0	DC auxiliary channel	200.0	good	n/a
 POL $PZ	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
 POL $T1	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a
 POL A47	EEG	µV	0.0	100.0	ElectroEncephaloGram	200.0	good	n/a

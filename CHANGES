@@ -1,3 +1,7 @@
+1.0.5	2026-12-21
+  - Reclassified sub-02 auxiliary channels in sub-02_task-task_channels.tsv and sub-02_task-task_eeg.json (32 EEG, 2 EOG, 1 ECG, 1 EMG, 4 MISC) and documented them in README.
+  - Resolved sub-04 (s3clp_sz_0118.edf, raw), sub-05 (s3clp_sz_0240.edf, raw), and sub-06 (s3clp_sz_0240_out.edf, AR2 _out) by direct signal comparison against Zenodo 221095 EDFs, updated the omitted-files list (s3clp_sz_0118_out.edf among 7 omitted AR2 + 2 raw = 9 omitted), and added an explicit Deduplication / analysis selection rule for the 4 raw+AR2 pairs.
+  - Bumped Version to 1.0.5.
 1.0.4	2026-12-20
   - Scrubbed sub-*_scans.tsv acq_time dates to n/a for de-identification.
   - EthicsApprovals now quotes the source paper's approval (UCLA IRB#15-001481) instead of "exempt"; README ethics line matches.
